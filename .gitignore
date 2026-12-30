@@ -1,0 +1,7 @@
+gen/
+build*/
+*.gsh
+*.rpx
+*.wuhb
+*.elf
+__pycache__/

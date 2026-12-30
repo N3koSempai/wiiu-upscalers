@@ -1,0 +1,21 @@
+wiiu-upscalers
+Copyright (c) 2026 n3kosempai
+https://github.com/N3koSempai/wiiu-upscalers
+
+n3ko Scaler 1.0 was designed by n3kosempai.
+
+Redistributions of this software, in source or binary form, must keep this
+notice, as set out in section 4 of the Apache License 2.0.
+
+Third-party components keep their own licenses:
+
+- AMD FidelityFX Super Resolution 1.0 (core/fsr1): MIT, core/fsr1/LICENSE.txt
+- Qualcomm Snapdragon Game Super Resolution 1 and 2 (core/sgsr1, core/sgsr2,
+  and parts of core/n3ko): BSD-3-Clause, see the LICENSE files in those folders
+- Depth/motion dilation idea from Arm Accuracy Super Resolution, derived from
+  AMD FSR 2 (core/n3ko): MIT, core/n3ko/LICENSE.arm-asr-MIT.txt
+- demos/compare/src/font.h and col_gsh.h, from wiiu-sdl3-gx2: Zlib,
+  LICENSES/Zlib-wiiu-sdl3-gx2.txt
+
+FSR, FidelityFX, Snapdragon and Arm ASR are trademarks of their owners. This
+project is not affiliated with or endorsed by them.
