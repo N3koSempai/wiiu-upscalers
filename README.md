@@ -21,7 +21,7 @@ GPU upscalers running on a real Wii U, on top of [wiiu-sdl3-gx2](https://github.
 | Balanced 1.7x | 1129x635 | **12.33** | 12.92 |
 | Performance 2x | 960x540 | not measured | 12.00 |
 
-In the author's visual judgement n3ko also looks better than GSR 2, and Balanced is good.
+I designed n3ko Scaler 1.0.0 (experimental) to be balanced and to offer the best performance on the Wii U in the Balanced preset.
 
 It is two passes:
 
